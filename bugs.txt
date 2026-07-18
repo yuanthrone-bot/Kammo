@@ -1,0 +1,495 @@
+[WitherPanel Daemon]: Checking server disk space usage, this could take a few seconds...
+[WitherPanel Daemon]: Updating process configuration files...
+[WitherPanel Daemon]: Ensuring file permissions are set correctly, this could take a few seconds...
+[WitherPanel Daemon]: Pulling Docker container image, this could take a few minutes to complete...
+[WitherPanel Daemon]: Finished pulling Docker container image
+container@witherpanel~ java -version
+openjdk version "25.0.3" 2026-04-21 LTS
+OpenJDK Runtime Environment Temurin-25.0.3+9 (build 25.0.3+9-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.3+9 (build 25.0.3+9-LTS, mixed mode, sharing)
+container@witherpanel~ java -Xms128M -XX:MaxRAMPercentage=95.0 -Dterminal.jline=false -Dterminal.ansi=true @unix_args.txt
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by cpw.mods.jarhandling.impl.SecureJarVerifier$UnsafeAccessor (file:/home/container/libraries/cpw/mods/securejarhandler/3.0.8/securejarhandler-3.0.8.jar)
+WARNING: Please consider reporting this to the maintainers of class cpw.mods.jarhandling.impl.SecureJarVerifier$UnsafeAccessor
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[11:23:58.736] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, neoforgeserver, --fml.neoForgeVersion, 21.4.157, --fml.fmlVersion, 6.0.18, --fml.mcVersion, 1.21.4, --fml.neoFormVersion, 20241203.161809] 
+[11:23:58.737] [main/INFO] [Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 25.0.3+9-LTS 
+[11:23:58.738] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher 11.0.4+main.d2e20e43 starting: java version 25.0.3 by Eclipse Adoptium; OS Linux arch amd64 version 6.8.0-85-generic 
+[11:23:58.802] [main/INFO] [loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is neoforgeserver 
+[11:23:58.839] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/home/container/libraries/net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar%2385!/ Service=ModLauncher Env=SERVER 
+[11:23:59.064] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "server-1.21.4-20241203.161809-srg.jar" [locator: production server provider +net.neoforged:neoforge:21.4.157:server] 
+[11:23:59.080] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.4.157-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[libraries/net/neoforged/neoforge/21.4.157/neoforge-21.4.157-universal.jar]], reader: mod manifest] 
+[11:23:59.085] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "forgedengine-1.0.0.jar" [locator: {mods folder locator at /home/container/mods}, reader: mod manifest] 
+[11:23:59.155] [main/INFO] [loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection 
+[11:23:59.155] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.3.jar" [parent: neoforge-21.4.157-universal.jar, locator: jarinjar, reader: mod manifest] 
+[11:23:59.156] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.4.157.jar" [parent: neoforge-21.4.157-universal.jar, locator: jarinjar, reader: mod manifest] 
+[11:23:59.157] [main/INFO] [loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+                Name Version (Mod Id)
+                Minecraft 1.21.4 (minecraft)
+                NeoForge 21.4.157 (neoforge)
+                The Forged Engine - Tomaterrency Market 1.0.0 (forgedengine) 
+[11:23:59.372] [main/INFO] [LaunchServiceHandler/MODLAUNCHER]: Launching target 'neoforgeserver' with arguments [] 
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by com.sun.jna.Native in module com.sun.jna (union:/home/container/libraries/net/java/dev/jna/jna/5.15.0/jna-5.15.0.jar%23134!/)
+WARNING: Use --enable-native-access=com.sun.jna to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+[11:23:59] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[11:24:02] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.4.157, for MC 1.21.4
+[11:24:02] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[11:24:02] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/container/libraries/net/minecraft/server/1.21.4-20241203.161809/server-1.21.4-20241203.161809-srg.jar%23142!/assets/.mcassetsroot' uses unexpected schema
+[11:24:02] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/container/libraries/net/minecraft/server/1.21.4-20241203.161809/server-1.21.4-20241203.161809-srg.jar%23142!/data/.mcassetsroot' uses unexpected schema
+[11:24:02] [main/WARN] [minecraft/Pack]: Missing metadata in pack file/TheForgedEngine-Economy-Datapack.zip
+[11:24:03] [main/INFO] [minecraft/RecipeManager]: Loaded 1370 recipes
+[11:24:03] [main/INFO] [minecraft/AdvancementTree]: Loaded 1481 advancements
+[11:24:03] [main/INFO] [ne.ne.ne.co.cr.RecipePriorityManager/]: Loaded 0 recipe priority overrides
+[11:24:03] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.21.4
+[11:24:03] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[11:24:03] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
+[11:24:03] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[11:24:03] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on 0.0.0.0:25933
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by io.netty.util.internal.NativeLibraryUtil in module io.netty.common (union:/home/container/libraries/io/netty/netty-common/4.1.115.Final/netty-common-4.1.115.Final.jar%23125!/)
+WARNING: Use --enable-native-access=io.netty.common to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+[11:24:03] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using epoll channel type
+[11:24:03] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "world"
+[11:24:04] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[11:24:05] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:24:05] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:24:05] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:24:05] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 1407 ms
+[11:24:05] [Server thread/INFO] [minecraft/DedicatedServer]: Done (1.567s)! For help, type "help"
+[11:24:05] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[11:25:05] [Server thread/INFO] [minecraft/MinecraftServer]: Server empty for 60 seconds, pausing
+container@witherpanel~ java -version
+openjdk version "25.0.3" 2026-04-21 LTS
+OpenJDK Runtime Environment Temurin-25.0.3+9 (build 25.0.3+9-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.3+9 (build 25.0.3+9-LTS, mixed mode, sharing)
+container@witherpanel~ java -Xms128M -XX:MaxRAMPercentage=95.0 -Dterminal.jline=false -Dterminal.ansi=true @unix_args.txt
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by cpw.mods.jarhandling.impl.SecureJarVerifier$UnsafeAccessor (file:/home/container/libraries/cpw/mods/securejarhandler/3.0.8/securejarhandler-3.0.8.jar)
+WARNING: Please consider reporting this to the maintainers of class cpw.mods.jarhandling.impl.SecureJarVerifier$UnsafeAccessor
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[11:23:58.736] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, neoforgeserver, --fml.neoForgeVersion, 21.4.157, --fml.fmlVersion, 6.0.18, --fml.mcVersion, 1.21.4, --fml.neoFormVersion, 20241203.161809] 
+[11:23:58.737] [main/INFO] [Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 25.0.3+9-LTS 
+[11:23:58.738] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher 11.0.4+main.d2e20e43 starting: java version 25.0.3 by Eclipse Adoptium; OS Linux arch amd64 version 6.8.0-85-generic 
+[11:23:58.802] [main/INFO] [loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is neoforgeserver 
+[11:23:58.839] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/home/container/libraries/net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar%2385!/ Service=ModLauncher Env=SERVER 
+[11:23:59.064] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "server-1.21.4-20241203.161809-srg.jar" [locator: production server provider +net.neoforged:neoforge:21.4.157:server] 
+[11:23:59.080] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.4.157-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[libraries/net/neoforged/neoforge/21.4.157/neoforge-21.4.157-universal.jar]], reader: mod manifest] 
+[11:23:59.085] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "forgedengine-1.0.0.jar" [locator: {mods folder locator at /home/container/mods}, reader: mod manifest] 
+[11:23:59.155] [main/INFO] [loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection 
+[11:23:59.155] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.3.jar" [parent: neoforge-21.4.157-universal.jar, locator: jarinjar, reader: mod manifest] 
+[11:23:59.156] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.4.157.jar" [parent: neoforge-21.4.157-universal.jar, locator: jarinjar, reader: mod manifest] 
+[11:23:59.157] [main/INFO] [loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+                Name Version (Mod Id)
+
+                Minecraft 1.21.4 (minecraft)
+                NeoForge 21.4.157 (neoforge)
+                The Forged Engine - Tomaterrency Market 1.0.0 (forgedengine) 
+[11:23:59.372] [main/INFO] [LaunchServiceHandler/MODLAUNCHER]: Launching target 'neoforgeserver' with arguments [] 
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by com.sun.jna.Native in module com.sun.jna (union:/home/container/libraries/net/java/dev/jna/jna/5.15.0/jna-5.15.0.jar%23134!/)
+WARNING: Use --enable-native-access=com.sun.jna to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+[11:23:59] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[11:24:02] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.4.157, for MC 1.21.4
+[11:24:02] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[11:24:02] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/container/libraries/net/minecraft/server/1.21.4-20241203.161809/server-1.21.4-20241203.161809-srg.jar%23142!/assets/.mcassetsroot' uses unexpected schema
+[11:24:02] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/container/libraries/net/minecraft/server/1.21.4-20241203.161809/server-1.21.4-20241203.161809-srg.jar%23142!/data/.mcassetsroot' uses unexpected schema
+[11:24:02] [main/WARN] [minecraft/Pack]: Missing metadata in pack file/TheForgedEngine-Economy-Datapack.zip
+[11:24:03] [main/INFO] [minecraft/RecipeManager]: Loaded 1370 recipes
+[11:24:03] [main/INFO] [minecraft/AdvancementTree]: Loaded 1481 advancements
+[11:24:03] [main/INFO] [ne.ne.ne.co.cr.RecipePriorityManager/]: Loaded 0 recipe priority overrides
+[11:24:03] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.21.4
+[11:24:03] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[11:24:03] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
+[11:24:03] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[11:24:03] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on 0.0.0.0:25933
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by io.netty.util.internal.NativeLibraryUtil in module io.netty.common (union:/home/container/libraries/io/netty/netty-common/4.1.115.Final/netty-common-4.1.115.Final.jar%23125!/)
+WARNING: Use --enable-native-access=io.netty.common to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+[11:24:03] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using epoll channel type
+[11:24:03] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "world"
+[11:24:04] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[11:24:05] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:24:05] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:24:05] [Worker-Main-1/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:24:05] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 1407 ms
+[11:24:05] [Server thread/INFO] [minecraft/DedicatedServer]: Done (1.567s)! For help, type "help"
+[11:24:05] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[11:25:05] [Server thread/INFO] [minecraft/MinecraftServer]: Server empty for 60 seconds, pausing
+stop
+[11:26:36] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping the server
+[11:26:36] [Server thread/INFO] [minecraft/MinecraftServer]: Stopping server
+[11:26:36] [Server thread/INFO] [minecraft/MinecraftServer]: Saving players
+[11:26:36] [Server thread/INFO] [minecraft/MinecraftServer]: Saving worlds
+[11:26:36] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[11:26:36] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[11:26:36] [Server thread/INFO] [minecraft/MinecraftServer]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[11:26:36] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[11:26:36] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[11:26:36] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[11:26:36] [Server thread/INFO] [minecraft/MinecraftServer]: ThreadedAnvilChunkStorage: All dimensions are saved
+
+[WitherPanel Daemon]: Checking server disk space usage, this could take a few seconds...
+[WitherPanel Daemon]: Updating process configuration files...
+[WitherPanel Daemon]: Ensuring file permissions are set correctly, this could take a few seconds...
+[WitherPanel Daemon]: Pulling Docker container image, this could take a few minutes to complete...
+[WitherPanel Daemon]: Finished pulling Docker container image
+container@witherpanel~ java -version
+openjdk version "25.0.3" 2026-04-21 LTS
+OpenJDK Runtime Environment Temurin-25.0.3+9 (build 25.0.3+9-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.3+9 (build 25.0.3+9-LTS, mixed mode, sharing)
+container@witherpanel~ java -Xms128M -XX:MaxRAMPercentage=95.0 -Dterminal.jline=false -Dterminal.ansi=true @unix_args.txt
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by cpw.mods.jarhandling.impl.SecureJarVerifier$UnsafeAccessor (file:/home/container/libraries/cpw/mods/securejarhandler/3.0.8/securejarhandler-3.0.8.jar)
+WARNING: Please consider reporting this to the maintainers of class cpw.mods.jarhandling.impl.SecureJarVerifier$UnsafeAccessor
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+[11:26:42.080] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, neoforgeserver, --fml.neoForgeVersion, 21.4.157, --fml.fmlVersion, 6.0.18, --fml.mcVersion, 1.21.4, --fml.neoFormVersion, 20241203.161809] 
+[11:26:42.082] [main/INFO] [Launcher/MODLAUNCHER]: JVM identified as Eclipse Adoptium OpenJDK 64-Bit Server VM 25.0.3+9-LTS 
+[11:26:42.083] [main/INFO] [Launcher/MODLAUNCHER]: ModLauncher 11.0.4+main.d2e20e43 starting: java version 25.0.3 by Eclipse Adoptium; OS Linux arch amd64 version 6.8.0-85-generic 
+[11:26:42.149] [main/INFO] [loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is neoforgeserver 
+[11:26:42.185] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/home/container/libraries/net/fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/sponge-mixin-0.15.2+mixin.0.8.7.jar%2385!/ Service=ModLauncher Env=SERVER 
+[11:26:42.382] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "server-1.21.4-20241203.161809-srg.jar" [locator: production server provider +net.neoforged:neoforge:21.4.157:server] 
+[11:26:42.396] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "neoforge-21.4.157-universal.jar" [locator: PathBasedLocator[name=neoforge, paths=[libraries/net/neoforged/neoforge/21.4.157/neoforge-21.4.157-universal.jar]], reader: mod manifest] 
+[11:26:42.402] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found mod file "forgedengine-1.0.0.jar" [locator: {mods folder locator at /home/container/mods}, reader: mod manifest] 
+[11:26:42.478] [main/INFO] [loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection 
+[11:26:42.478] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found gamelibrary file "mixinextras-neoforge-0.5.3.jar" [parent: neoforge-21.4.157-universal.jar, locator: jarinjar, reader: mod manifest] 
+[11:26:42.478] [main/INFO] [loading.moddiscovery.ModDiscoverer/SCAN]: Found library file "net.neoforged.neoforge-coremods-21.4.157.jar" [parent: neoforge-21.4.157-universal.jar, locator: jarinjar, reader: mod manifest] 
+[11:26:42.479] [main/INFO] [loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+                Name Version (Mod Id)
+                Minecraft 1.21.4 (minecraft)
+                NeoForge 21.4.157 (neoforge)
+                The Forged Engine - Tomaterrency Market 1.0.0 (forgedengine) 
+[11:26:42.683] [main/INFO] [LaunchServiceHandler/MODLAUNCHER]: Launching target 'neoforgeserver' with arguments [] 
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by com.sun.jna.Native in module com.sun.jna (union:/home/container/libraries/net/java/dev/jna/jna/5.15.0/jna-5.15.0.jar%23134!/)
+WARNING: Use --enable-native-access=com.sun.jna to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+[11:26:43] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[11:26:46] [modloading-worker-0/INFO] [ne.ne.ne.co.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.4.157, for MC 1.21.4
+[11:26:46] [main/INFO] [mojang/YggdrasilAuthenticationService]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[11:26:46] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/container/libraries/net/minecraft/server/1.21.4-20241203.161809/server-1.21.4-20241203.161809-srg.jar%23142!/assets/.mcassetsroot' uses unexpected schema
+[11:26:46] [main/WARN] [minecraft/VanillaPackResourcesBuilder]: Assets URL 'union:/home/container/libraries/net/minecraft/server/1.21.4-20241203.161809/server-1.21.4-20241203.161809-srg.jar%23142!/data/.mcassetsroot' uses unexpected schema
+[11:26:46] [main/INFO] [minecraft/MinecraftServer]: Found new data pack file/economy-datapack, loading it automatically
+[11:26:47] [main/INFO] [minecraft/RecipeManager]: Loaded 1370 recipes
+[11:26:47] [main/ERROR] [minecraft/ServerFunctionLibrary]: Failed to load function economy:buy
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Macro without variables on line 1
+        at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?] {}
+Caused by: java.lang.IllegalArgumentException: Macro without variables on line 1
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.StringTemplate.fromString(StringTemplate.java:36) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.FunctionBuilder.addMacro(FunctionBuilder.java:47) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:75) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:87) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+        ... 5 more
+[11:26:47] [main/ERROR] [minecraft/ServerFunctionLibrary]: Failed to load function economy:shop/stock_redstone
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 288: ..."text":" \<--[HERE]
+        at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?] {}
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 288: ..."text":" \<--[HERE]
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:80) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:87) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+        ... 5 more
+[11:26:47] [main/ERROR] [minecraft/ServerFunctionLibrary]: Failed to load function economy:shop/stock_beef
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 272: ..."text":" \<--[HERE]
+        at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?] {}
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 272: ..."text":" \<--[HERE]
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:80) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:87) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+        ... 5 more
+[11:26:47] [main/ERROR] [minecraft/ServerFunctionLibrary]: Failed to load function economy:shop/stock_wheat
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 272: ..."text":" \<--[HERE]
+        at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?] {}
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 272: ..."text":" \<--[HERE]
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:80) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:87) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+        ... 5 more
+[11:26:47] [main/ERROR] [minecraft/ServerFunctionLibrary]: Failed to load function economy:shop/stock_lapis_lazuli
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 299: ..."text":" \<--[HERE]
+        at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?] {}
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 299: ..."text":" \<--[HERE]
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:80) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:87) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+        ... 5 more
+[11:26:47] [main/ERROR] [minecraft/ServerFunctionLibrary]: Failed to load function economy:shop/stock_diamond
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 279: ..."text":" \<--[HERE]
+        at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?] {}
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 279: ..."text":" \<--[HERE]
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:80) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:87) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+        ... 5 more
+[11:26:47] [main/ERROR] [minecraft/ServerFunctionLibrary]: Failed to load function economy:shop/stock_nether_star
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 296: ..."text":" \<--[HERE]
+        at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?] {}
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 296: ..."text":" \<--[HERE]
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:80) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:87) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+        ... 5 more
+[11:26:47] [main/ERROR] [minecraft/ServerFunctionLibrary]: Failed to load function economy:shop/stock_stone
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 271: ..."text":" \<--[HERE]
+        at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?] {}
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 271: ..."text":" \<--[HERE]
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:80) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:87) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+        ... 5 more
+[11:26:47] [main/ERROR] [minecraft/ServerFunctionLibrary]: Failed to load function economy:shop/stock_netherite_scrap
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 312: ..."text":" \<--[HERE]
+        at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?] {}
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 312: ..."text":" \<--[HERE]
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:80) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:87) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+        ... 5 more
+[11:26:47] [main/ERROR] [minecraft/ServerFunctionLibrary]: Failed to load function economy:shop/stock_oak_log
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 279: ..."text":" \<--[HERE]
+        at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?] {}
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 279: ..."text":" \<--[HERE]
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:80) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:87) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+        ... 5 more
+[11:26:47] [main/ERROR] [minecraft/ServerFunctionLibrary]: Failed to load function economy:shop/stock_ender_pearl
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 295: ..."text":" \<--[HERE]
+        at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?] {}
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 295: ..."text":" \<--[HERE]
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:80) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:87) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+        ... 5 more
+[11:26:47] [main/ERROR] [minecraft/ServerFunctionLibrary]: Failed to load function economy:shop/stock_emerald
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 279: ..."text":" \<--[HERE]
+        at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?] {}
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 279: ..."text":" \<--[HERE]
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:80) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:87) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+        ... 5 more
+[11:26:47] [main/ERROR] [minecraft/ServerFunctionLibrary]: Failed to load function economy:shop/stock_iron_ingot
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 291: ..."text":" \<--[HERE]
+        at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?] {}
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 291: ..."text":" \<--[HERE]
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:80) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:87) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+        ... 5 more
+[11:26:47] [main/ERROR] [minecraft/ServerFunctionLibrary]: Failed to load function economy:shop/stock_feather
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 280: ..."text":" \<--[HERE]
+        at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?] {}
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 280: ..."text":" \<--[HERE]
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:80) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:87) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+        ... 5 more
+[11:26:47] [main/ERROR] [minecraft/ServerFunctionLibrary]: Failed to load function economy:tp/p2p
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Macro without variables on line 1
+        at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?] {}
+Caused by: java.lang.IllegalArgumentException: Macro without variables on line 1
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.StringTemplate.fromString(StringTemplate.java:36) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.FunctionBuilder.addMacro(FunctionBuilder.java:47) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:75) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:87) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+        ... 5 more
+[11:26:47] [main/ERROR] [minecraft/ServerFunctionLibrary]: Failed to load function economy:shop/stock_string
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 276: ..."text":" \<--[HERE]
+        at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?] {}
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 276: ..."text":" \<--[HERE]
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:80) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:87) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+        ... 5 more
+[11:26:47] [main/ERROR] [minecraft/ServerFunctionLibrary]: Failed to load function economy:shop/stock_gold_ingot
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 291: ..."text":" \<--[HERE]
+        at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?] {}
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 291: ..."text":" \<--[HERE]
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:80) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:87) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+        ... 5 more
+[11:26:47] [main/ERROR] [minecraft/ServerFunctionLibrary]: Failed to load function economy:shop/stock_coal
+java.util.concurrent.CompletionException: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 267: ..."text":" \<--[HERE]
+        at java.base/java.util.concurrent.CompletableFuture.wrapInCompletionException(CompletableFuture.java:323) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:359) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:364) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1791) ~[?:?] {}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019) ~[?:?] {}
+        at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187) ~[?:?] {}
+Caused by: java.lang.IllegalArgumentException: Whilst parsing command on line 1: Invalid escape sequence '\u' in quoted string at position 267: ..."text":" \<--[HERE]
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.commands.functions.CommandFunction.fromLines(CommandFunction.java:80) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at TRANSFORMER/minecraft@1.21.4/net.minecraft.server.ServerFunctionLibrary.lambda$reload$3(ServerFunctionLibrary.java:87) ~[server-1.21.4-20241203.161809-srg.jar%23142!/:?] {re:classloading}
+        at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789) ~[?:?] {}
+        ... 5 more
+[11:26:47] [main/INFO] [minecraft/AdvancementTree]: Loaded 1497 advancements
+[11:26:47] [main/INFO] [ne.ne.ne.co.cr.RecipePriorityManager/]: Loaded 0 recipe priority overrides
+[11:26:47] [Server thread/INFO] [minecraft/DedicatedServer]: Starting minecraft server version 1.21.4
+[11:26:47] [Server thread/INFO] [minecraft/DedicatedServer]: Loading properties
+[11:26:47] [Server thread/INFO] [minecraft/DedicatedServer]: Default game type: SURVIVAL
+[11:26:47] [Server thread/INFO] [minecraft/MinecraftServer]: Generating keypair
+[11:26:47] [Server thread/INFO] [minecraft/DedicatedServer]: Starting Minecraft server on 0.0.0.0:25933
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::loadLibrary has been called by io.netty.util.internal.NativeLibraryUtil in module io.netty.common (union:/home/container/libraries/io/netty/netty-common/4.1.115.Final/netty-common-4.1.115.Final.jar%23125!/)
+WARNING: Use --enable-native-access=io.netty.common to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+[11:26:47] [Server thread/INFO] [minecraft/ServerConnectionListener]: Using epoll channel type
+[11:26:47] [Server thread/INFO] [minecraft/DedicatedServer]: Preparing level "world"
+[11:26:47] [Server thread/INFO] [minecraft/MinecraftServer]: Preparing start region for dimension minecraft:overworld
+[11:26:49] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:26:49] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:26:49] [Worker-Main-3/INFO] [minecraft/LoggerChunkProgressListener]: Preparing spawn area: 0%
+[11:26:49] [Server thread/INFO] [minecraft/LoggerChunkProgressListener]: Time elapsed: 1532 ms
+[11:26:49] [Server thread/INFO] [minecraft/DedicatedServer]: Done (1.664s)! For help, type "help"
+[11:26:49] [Server thread/INFO] [ne.ne.ne.se.pe.PermissionAPI/]: Successfully initialized permission handler neoforge:default_handler
+[11:27:49] [Server thread/INFO] [minecraft/MinecraftServer]: Server empty for 60 seconds, pausing
